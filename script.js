@@ -13,7 +13,7 @@ const disPlayData = (array) =>{
 
    for (myData of array){
     const card = document.createElement("div");
-    card.className="bg-white shadow-lg rounded-2xl p-6 space-y-4";
+    card.className="bg-white shadow-lg rounded-2xl p-6 space-y-4 mb-1";
     card.innerHTML=`
      <h1 id="title" class="text-2xl font-bold text-gray-800">
                 ${myData.title}
